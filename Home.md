@@ -54,14 +54,9 @@
 <details>
   <summary>RAID 10</summary>
   Combinaison de RAID 1 et RAID 0 offrant haute disponibilité et grande performance.
-</details>
 
-<details>
   <summary>RAID 50</summary>
   Combinaison de RAID 5 et RAID 0 pour une haute disponibilité et une meilleure performance.
-</details>
 
-<details>
   <summary>RAID 60</summary>
   Combinaison de RAID 6 et RAID 0 pour haute disponibilité avec une tolérance de panne plus élevée.
-</details>
